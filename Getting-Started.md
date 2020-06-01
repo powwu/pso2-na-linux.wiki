@@ -60,5 +60,5 @@ Wait for the installation to finish, and then continue following the steps.
 Now that you've successfully installed your Windows VM, there are a couple paths you can take depending on what hardware you have.
 
 - [Any GPU running on host, dedicated GPU running in VM](https://github.com/powwu/pso2-na-linux/wiki/Dedicated-GPU-on-VM)
-- Dedicated GPU running on host, integrated GPU running in VM
+- [Dedicated GPU running on host, integrated GPU running in VM](https://github.com/powwu/pso2-na-linux/wiki/Integrated-GPU-on-VM)
 - Integrated GPU running on host, OpenGL video acceleration for VM
