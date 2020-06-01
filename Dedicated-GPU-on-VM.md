@@ -76,5 +76,5 @@ Then, edit your virtual machine. Add your PCI host devices (your GPU, and anythi
 
 ## Yet another fork in the road
 Now from here, you have some options.
-- **If your GPU is successfully connected to the VM, but not outputting to the monitor, then you can try setting up Looking Glass in the [[Integrated GPU on VM]] page. You can also follow this if you don't have a second monitor/second output to plug into.**
+- **If your GPU is successfully connected to the VM, but not outputting to the monitor, then you can try setting up Looking Glass in the [Integrated GPU on VM](https://github.com/powwu/pso2-na-linux/wiki/Integrated-GPU-on-VM#setting-up-looking-glass) page. You can also follow this if you don't have a second monitor/second output to plug into.**
 - If all is working well, then continue to the [[Post-complete install]] page for instructions on installing PSO2.
