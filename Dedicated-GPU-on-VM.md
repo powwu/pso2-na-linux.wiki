@@ -72,4 +72,9 @@ Example output:
 [    2.061326] vfio-pci 0000:06:00.0: enabling device (0100 -> 0103)
 ```
 
+Then, edit your virtual machine. Add your PCI host devices (your GPU, and anything else you passed through to VFIO). Remove the video devices (Spice server first, then QXL). Make sure to pass through a USB keyboard and mouse as well! Plug your GPU into a monitor, and start the VM. If all went according to plan, your VM should be outputting to a monitor.
 
+## Yet another fork in the road
+Now from here, you have some options.
+- **If your GPU is successfully connected to the VM, but not outputting to the monitor, then you can try setting up Looking Glass in the [[Integrated GPU on VM]] page. You can also follow this if you don't have a second monitor/second output to plug into.**
+- If all is working well, then continue to the [[Post-complete install]] page for instructions on installing PSO2.
