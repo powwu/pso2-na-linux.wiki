@@ -129,4 +129,5 @@ looking-glass-client -s
 ```
 You should be able to start your VM now. If you want to be able to use your mouse and keyboard on your host and in the VM, remove the `-s` flag and detach both from your VM. Do be warned, however, that this will disable sound support.
 
-- If all is working well, then continue to the [[Post-complete install]] page for instructions on installing PSO2.
+# Finished
+If all is working well, then continue to the [[Post-complete install]] page for instructions on installing PSO2.
