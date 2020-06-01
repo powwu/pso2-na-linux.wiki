@@ -46,7 +46,7 @@ Now that you're in the customization panel, make sure that your firmware is set 
 ![](https://raw.githubusercontent.com/powwu/pso2-na-linux/master/uefi.png)
 #### MAKE SURE YOUR CHIPSET IS SET TO Q35, NOT I440FX. THE MICROSOFT STORE WILL ERROR OUT
 
-Now, you can press begin installation. There is not much important to note here, except:
+Now, you can press begin installation. (Network default not active? Read the [Troubleshooting page](https://github.com/powwu/pso2-na-linux/wiki/Troubleshooting).)There is not much important to note here, except:
 - In the OVMF command line, press exit. Then locate your installation media.
 
 ![](https://raw.githubusercontent.com/powwu/pso2-na-linux/master/exit.jpg)
