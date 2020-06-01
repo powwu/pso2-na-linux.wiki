@@ -1,0 +1,1 @@
+Replace your QXL video device with a Virtio one. Then, in the Spice display settings, disable listening and turn on OpenGL. If any issues arise, see [[Troubleshooting]].
