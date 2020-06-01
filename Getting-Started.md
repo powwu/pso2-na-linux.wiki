@@ -61,4 +61,4 @@ Now that you've successfully installed your Windows VM, there are a couple paths
 
 - [Any GPU running on host, dedicated GPU running in VM](https://github.com/powwu/pso2-na-linux/wiki/Dedicated-GPU-on-VM)
 - [Dedicated GPU running on host, integrated GPU running in VM](https://github.com/powwu/pso2-na-linux/wiki/Integrated-GPU-on-VM)
-- Integrated GPU running on host, OpenGL video acceleration for VM
+- [Integrated GPU running on host, OpenGL video acceleration for VM](https://github.com/powwu/pso2-na-linux/wiki/OpenGL-Video-Acceleration)
