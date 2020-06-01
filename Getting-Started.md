@@ -1,4 +1,4 @@
-# Getting Started
+
 Hello and welcome! If you are reading this, there is a good chance that you want to play PSO2 on Linux without the hindrance of GameGuard blocking you. If this rings true, you've come to the right place!
 
 ## Overview
