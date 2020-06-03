@@ -7,7 +7,7 @@ Follow [these instructions](https://blog.programster.org/kvm-missing-default-net
 If using an Intel iGPU, try making a virtual GPU via [https://wiki.archlinux.org/index.php/Intel_GVT-g](GVT-g).
 
 ## My game won't start!
-Try [enabling the hidden Administrator account](https://www.technipages.com/windows-administrator-account-login-screen) and fixing file permissions in the Tweaker.
+Try [enabling the hidden Administrator account](https://www.technipages.com/windows-administrator-account-login-screen), re-configuring `netplwiz`, and fixing file permissions in the Tweaker.
 
 ## How do I pass through a controller?
 To pass through a controller, do as follows:
