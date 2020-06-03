@@ -1,6 +1,6 @@
 Welcome to your new Windows VM!
 
-### Disable UAC prompt secure desktop
+### Disable UAC prompting on secure desktop
 Press Windows Key + R and run `secpol.msc`. Under local settings, disable "User account control: Switch to the secure desktop when prompting for elevation".
 
 ### Installing the game
