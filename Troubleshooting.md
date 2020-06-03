@@ -15,3 +15,6 @@ To pass through a controller, do as follows:
 - Click "Add"
 - Click "USB Host Device"
 and then select your desired controller.
+
+## My sound is delayed!
+Try using an alternative method of VM sound, such as via [PulseAudio](https://mathiashueber.com/virtual-machine-audio-setup-get-pulse-audio-working/).
