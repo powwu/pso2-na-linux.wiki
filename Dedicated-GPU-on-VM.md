@@ -72,7 +72,7 @@ Example output:
 [    2.061326] vfio-pci 0000:06:00.0: enabling device (0100 -> 0103)
 ```
 
-Then, edit your virtual machine. Add your PCI host devices (your GPU, and anything else you passed through to VFIO). Remove the video devices (Spice server first, then QXL). Make sure to pass through a USB keyboard and mouse as well! Plug your GPU into a monitor, and start the VM. If all went according to plan, your VM should be outputting to a monitor.
+Then, edit your virtual machine. Add your PCI host devices (your GPU, and anything else you passed through to VFIO). Remove the video devices (Spice server first, then QXL). Make sure to pass through a USB keyboard and mouse as well! (Alternatively, you could use toggling via [evdev](https://wiki.archlinux.org/index.php/PCI_passthrough_via_OVMF#Passing_keyboard/mouse_via_Evdev).) Plug your GPU into a monitor, and start the VM. If all went according to plan, your VM should be outputting to a monitor.
 
 ## Yet another fork in the road
 Now from here, you have some options.
